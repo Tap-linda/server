@@ -1,0 +1,16 @@
+{
+  "name": "ejemplo_servidor",
+  "version": "1.0.0",
+  "description": "ejemplo",
+  "main": "index.js",
+  "scripts": {
+    "dev": "json-server --watch db.json --port 4000",
+    "start": "json-server db.json --port 4000"
+  },
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}
